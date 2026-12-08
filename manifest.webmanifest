@@ -1,0 +1,16 @@
+{
+  "name": "SAAA MTC Navigator",
+  "short_name": "MTC Navigator",
+  "description": "SAAA Maintenance Training Course notes, references and CASA material, offline.",
+  "start_url": "./index.html#/course",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#fbfaf7",
+  "theme_color": "#1f5f8b",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="MTC Navigator">
+<meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#17181a" media="(prefers-color-scheme: dark)">
+<title>SAAA MTC Navigator</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<header class="bar">
+  <button class="icon-btn" id="menuBtn" aria-label="Show contents" aria-expanded="false">
+    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+  </button>
+  <h1>SAAA MTC</h1>
+  <nav class="tabs" aria-label="Sections">
+    <a href="#/course" data-view="course">Course</a>
+    <a href="#/library" data-view="library">Library</a>
+    <a href="#/updates" data-view="updates">Updates<span class="dot" id="updDot" hidden></span></a>
+  </nav>
+  <input id="q" type="search" placeholder="Search…" autocomplete="off" autocapitalize="off" spellcheck="false">
+</header>
+
+<div id="banner" class="banner" hidden></div>
+
+<div class="layout">
+  <aside id="side" class="side" aria-label="Contents"></aside>
+  <div id="scrim" class="scrim" hidden></div>
+
+  <main id="view-course" class="view" hidden>
+    <div id="course"></div>
+    <p id="noHits" class="muted" hidden>No topics match.</p>
+  </main>
+
+  <main id="view-library" class="view" hidden>
+    <div class="lib-head">
+      <h2>Library</h2>
+      <div class="seg" role="group" aria-label="Show">
+        <button data-filter="all" class="on">All</button>
+        <button data-filter="missing">Not on iPad</button>
+        <button data-filter="outdated">Needs update</button>
+      </div>
+    </div>
+    <p class="muted" id="libSummary"></p>
+    <div id="library"></div>
+  </main>
+
+  <main id="view-updates" class="view" hidden>
+    <h2>Documents &amp; updates</h2>
+    <div class="cards">
+      <div class="card"><div class="k">On this iPad</div><div class="v" id="stInstalled">–</div><div class="s" id="stInstalledSub"></div></div>
+      <div class="card"><div class="k">Library version</div><div class="v" id="stCatalog">–</div><div class="s" id="stCatalogSub"></div></div>
+      <div class="card"><div class="k">Last online check</div><div class="v" id="stChecked">–</div><div class="s" id="stCheckedSub"></div></div>
+      <div class="card"><div class="k">Storage used</div><div class="v" id="stStorage">–</div><div class="s" id="stStorageSub"></div></div>
+    </div>
+
+    <section class="panel">
+      <h3>Check for updates</h3>
+      <p>Your PC checks FAA, CASA, SAAA and the Federal Register for newer copies on a schedule, then packages any changes as <b>MTC-Update-&lt;date&gt;.zip</b>. The PC uploads those zips to your private GitHub library. This button checks whether newer copies exist than the ones on this iPad.</p>
+      <div class="row">
+        <button class="btn primary" id="checkBtn">Check now</button>
+        <label class="switch"><input type="checkbox" id="autoCheck"> <span>Check automatically when the app opens</span></label>
+      </div>
+      <div id="checkResult" class="result" hidden></div>
+    </section>
+
+    <section class="panel">
+      <h3>Import documents</h3>
+      <p>Pick <b>MTC-Library-Full.zip</b> (first time) or the latest <b>MTC-Update-&lt;date&gt;.zip</b> from the Files app. You can also pick individual PDFs. Everything is stored on this iPad and works offline.</p>
+      <p id="dlHelp" class="muted" hidden>The zips are kept in your private GitHub library. Open it in Safari (signed in to GitHub), tap the zip to download it to <b>Files → Downloads</b>, then come back here and import it.</p>
+      <div class="row">
+        <a class="btn" id="dlLink" href="#" target="_blank" rel="noopener" hidden>Download zips from GitHub ↗</a>
+        <button class="btn primary" id="importBtn">Import from Files…</button>
+        <input type="file" id="importInput" multiple accept=".zip,.pdf,.docx,application/zip,application/pdf" hidden>
+      </div>
+      <div id="importLog" class="result" hidden></div>
+    </section>
+
+    <section class="panel" id="changesPanel" hidden>
+      <h3>Recent changes found online</h3>
+      <ul id="changes" class="changes"></ul>
+    </section>
+
+    <section class="panel">
+      <h3>App</h3>
+      <p class="muted" id="appInfo"></p>
+      <div class="row">
+        <button class="btn" id="persistBtn">Keep documents permanently</button>
+        <button class="btn" id="reloadBtn">Reload app</button>
+        <button class="btn danger" id="clearBtn">Remove all documents…</button>
+      </div>
+    </section>
+  </main>
+</div>
+
+<div id="viewer" class="viewer" hidden>
+  <div class="viewer-bar">
+    <button class="btn" id="vClose">‹ Back</button>
+    <div class="v-title" id="vTitle"></div>
+    <button class="btn" id="vShare">Open in…</button>
+  </div>
+  <div class="viewer-body">
+    <iframe id="vFrame" title="Document viewer"></iframe>
+    <div id="vMsg" class="v-msg" hidden></div>
+  </div>
+</div>
+
+<div id="progress" class="progress" hidden>
+  <div class="progress-box">
+    <div id="pTitle">Importing…</div>
+    <div class="meter"><span id="pBar"></span></div>
+    <div id="pText" class="muted"></div>
+  </div>
+</div>
+
+<script src="version.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

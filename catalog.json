@@ -1,0 +1,1353 @@
+{
+    "generated":  "2026-12-08T09:03:17.7491629+11:00",
+    "lastCheck":  null,
+    "checkSummary":  null,
+    "download":  "https://github.com/dliving1/mtc-library/releases",
+    "groups":  [
+                   {
+                       "id":  "course-material-mtc-course-notes",
+                       "title":  "Course notes",
+                       "folder":  "Course Material/MTC Course Notes"
+                   },
+                   {
+                       "id":  "course-material-reference-material",
+                       "title":  "Reference material",
+                       "folder":  "Course Material/Reference Material"
+                   },
+                   {
+                       "id":  "casa-material-advisory-circulars",
+                       "title":  "CASA Advisory Circulars",
+                       "folder":  "CASA Material/Advisory Circulars"
+                   },
+                   {
+                       "id":  "casa-material-airworthiness-bulletins",
+                       "title":  "CASA Airworthiness Bulletins",
+                       "folder":  "CASA Material/Airworthiness Bulletins"
+                   },
+                   {
+                       "id":  "casa-material-caaps",
+                       "title":  "CASA CAAPs",
+                       "folder":  "CASA Material/CAAPs"
+                   },
+                   {
+                       "id":  "casa-material-legislation",
+                       "title":  "Legislation – CAR 1988",
+                       "folder":  "CASA Material/Legislation"
+                   },
+                   {
+                       "id":  "casa-material-legislation-caos",
+                       "title":  "Legislation – CAOs",
+                       "folder":  "CASA Material/Legislation/CAOs"
+                   },
+                   {
+                       "id":  "casa-material-legislation-casr-1998",
+                       "title":  "Legislation – CASR 1998",
+                       "folder":  "CASA Material/Legislation/CASR 1998"
+                   }
+               ],
+    "docs":  [
+                 {
+                     "path":  "Course Material/MTC Course Notes/MTC-1.1-Topics-01-05-Course-materials.pdf",
+                     "title":  "MTC-1.1-Topics-01-05-Course-materials",
+                     "group":  "course-material-mtc-course-notes",
+                     "ext":  "pdf",
+                     "size":  4000568,
+                     "sha256":  "1a6b46305f2cb40789a72d3b68434b199d7dbdf951f223d9d8bc26e02619014d",
+                     "modified":  "2026-11-14",
+                     "source":  "https://saaa.asn.au/wp-content/uploads/2020/07/MTC-1.1-Topics-1-5-Course-materials.pdf",
+                     "online":  {
+                                    "status":  "unchecked"
+                                }
+                 },
+                 {
+                     "path":  "Course Material/MTC Course Notes/MTC-1.1-Topics-06-10-Course-materials.pdf",
+                     "title":  "MTC-1.1-Topics-06-10-Course-materials",
+                     "group":  "course-material-mtc-course-notes",
+                     "ext":  "pdf",
+                     "size":  6343761,
+                     "sha256":  "19956ac519fc84ada571a67f90d18be7b0607aa7129a82a8b0ca62a050c4dcf9",
+                     "modified":  "2026-11-14",
+                     "source":  "https://saaa.asn.au/wp-content/uploads/2020/07/MTC-1.1-Topics-6-10-Course-materials-1.pdf",
+                     "online":  {
+                                    "status":  "unchecked"
+                                }
+                 },
+                 {
+                     "path":  "Course Material/MTC Course Notes/MTC-1.1-Topics-11-13-Course-materials.pdf",
+                     "title":  "MTC-1.1-Topics-11-13-Course-materials",
+                     "group":  "course-material-mtc-course-notes",
+                     "ext":  "pdf",
+                     "size":  2855741,
+                     "sha256":  "50432222968ad6852d30a54a797401b4336a6c334b4cc8d45fd73ead93f6f7fe",
+                     "modified":  "2026-11-14",
+                     "source":  "https://saaa.asn.au/wp-content/uploads/2020/07/MTC-1.1-Topics-11-13-Course-materials.pdf",
+                     "online":  {
+                                    "status":  "unchecked"
+                                }
+                 },
+                 {
+                     "path":  "Course Material/MTC Course Notes/MTC-1.1-Topics-14-16-Course-materials.pdf",
+                     "title":  "MTC-1.1-Topics-14-16-Course-materials",
+                     "group":  "course-material-mtc-course-notes",
+                     "ext":  "pdf",
+                     "size":  11510676,
+                     "sha256":  "9af9421f4188b460e02dd1bc57ac825ba36cce19e78abfa5af9f0a66dad85700",
+                     "modified":  "2026-11-14",
+                     "source":  "https://saaa.asn.au/wp-content/uploads/2020/07/MTC-1.1-Topics-14-16-Course-materials.pdf",
+                     "online":  {
+                                    "status":  "unchecked"
+                                }
+                 },
+                 {
+                     "path":  "Course Material/MTC Course Notes/MTC-2.10-Condition-Monitoring-Conduct-of-Inspections.pdf",
+                     "title":  "MTC-2.10-Condition-Monitoring-Conduct-of-Inspections",
+                     "group":  "course-material-mtc-course-notes",
+                     "ext":  "pdf",
+                     "size":  2125109,
+                     "sha256":  "2f9bc12a243b4007c7531dc1b8e1e5436e7c9a2c2c09290b7bdafc5537736fdf",
+                     "modified":  "2026-11-24",
+                     "source":  "https://saaa.asn.au/wp-content/uploads/2024/06/MTC-2.10-Condition-Monitoring-Conduct-of-Inspections.pdf",
+                     "online":  {
+                                    "status":  "unchecked"
+                                }
+                 },
+                 {
+                     "path":  "Course Material/MTC Course Notes/MTC-2.11-Hose-Connections.pdf",
+                     "title":  "MTC-2.11-Hose-Connections",
+                     "group":  "course-material-mtc-course-notes",
+                     "ext":  "pdf",
+                     "size":  1251239,
+                     "sha256":  "9d1ef7d3bae8e45af377bd6ee32aeabef63c9b8d99877c642367c78446d4f456",
+                     "modified":  "2026-11-25",
+                     "source":  "https://saaa.asn.au/wp-content/uploads/2024/06/MTC-2.11-Hose-Connections.pdf",
+                     "online":  {
+                                    "status":  "unchecked"
+                                }
+                 },
+                 {
+                     "path":  "Course Material/MTC Course Notes/MTC-2.12-Bearings-and-Gears.pdf",
+                     "title":  "MTC-2.12-Bearings-and-Gears",
+                     "group":  "course-material-mtc-course-notes",
+                     "ext":  "pdf",
+                     "size":  2262694,
+                     "sha256":  "d54e83c6ad32d1992fb6a9ed62edb73475fd641ebcd51df1fb9097e5143bbfb0",
+                     "modified":  "2026-11-25",
+                     "source":  "https://saaa.asn.au/wp-content/uploads/2024/06/MTC-2.12-Bearings-and-Gears.pdf",
+                     "online":  {
+                                    "status":  "unchecked"
+                                }
+                 },
+                 {
+                     "path":  "Course Material/MTC Course Notes/MTC-2.13-Inspection-Damage-Assessment.pdf",
+                     "title":  "MTC-2.13-Inspection-Damage-Assessment",
+                     "group":  "course-material-mtc-course-notes",
+                     "ext":  "pdf",
+                     "size":  644687,
+                     "sha256":  "c48d0fa85b412a62160b374218d04c6fb337c423a908b943a84d9c587f3bbad1",
+                     "modified":  "2026-11-26",
+                     "source":  "https://saaa.asn.au/wp-content/uploads/2024/06/MTC-2.13-Inspection-Damage-Assessement.pdf",
+                     "online":  {
+                                    "status":  "unchecked"
+                                }
+                 },
+                 {
+                     "path":  "Course Material/MTC Course Notes/MTC-2.14-Fabric-Coverings-Repairs.pdf",
+                     "title":  "MTC-2.14-Fabric-Coverings-Repairs",
+                     "group":  "course-material-mtc-course-notes",
+                     "ext":  "pdf",
+                     "size":  631686,
+                     "sha256":  "f8a22d975426ad7326450aa20f974dcaf4245ef99d85afaf2eb7f05d60990246",
+                     "modified":  "2026-11-26",
+                     "source":  "https://saaa.asn.au/wp-content/uploads/2026/11/MTC-2.14-Fabric-Coverings-Repairs.pdf",
+                     "online":  {
+                                    "status":  "unchecked"
+                                }
+                 },
+                 {
+                     "path":  "Course Material/MTC Course Notes/MTC-2.15-Fiberglass-and-Composite-Structures.pdf",
+                     "title":  "MTC-2.15-Fiberglass-and-Composite-Structures",
+                     "group":  "course-material-mtc-course-notes",
+                     "ext":  "pdf",
+                     "size":  1123495,
+                     "sha256":  "9526c6c21f2219c2cbbbb136230139ce26384eacbbf279bcceb0e5a6edaaffec",
+                     "modified":  "2026-12-07",
+                     "source":  "https://saaa.asn.au/wp-content/uploads/2026/11/MTC-2.15-Fiberglass-and-Composite-Structures.pdf",
+                     "online":  {
+                                    "status":  "unchecked"
+                                }
+                 },
+                 {
+                     "path":  "Course Material/MTC Course Notes/MTC-2.1-Safety-in-Aviation.pdf",
+                     "title":  "MTC-2.1-Safety-in-Aviation",
+                     "group":  "course-material-mtc-course-notes",
+                     "ext":  "pdf",
+                     "size":  8837286,
+                     "sha256":  "25918320d02a5faac05bfae010bfb7612922c1b869a155e40333f9767ca23606",
+                     "modified":  "2026-11-15",
+                     "source":  "https://saaa.asn.au/wp-content/uploads/2025/11/MTC-2.1-Saftey-in-Aviation.pdf",
+                     "online":  {
+                                    "status":  "unchecked"
+                                }
+                 },
+                 {
+                     "path":  "Course Material/MTC Course Notes/MTC-2.2-Aircraft-Maintenance-Measuring-Tools.pdf",
+                     "title":  "MTC-2.2-Aircraft-Maintenance-Measuring-Tools",
+                     "group":  "course-material-mtc-course-notes",
+                     "ext":  "pdf",
+                     "size":  928917,
+                     "sha256":  "f94ae2dc6a2675f6d3f2c9cbcccc3fe93836c507fd744c51f759bbdaace9cd46",
+                     "modified":  "2026-11-15",
+                     "source":  "https://saaa.asn.au/wp-content/uploads/2020/07/MTC-2.2-Aircraft-Maintenance-Measuring-Tools.pdf",
+                     "online":  {
+                                    "status":  "unchecked"
+                                }
+                 },
+                 {
+                     "path":  "Course Material/MTC Course Notes/MTC-2.3-Torque-Wrenches-and-Torque-Loading-Practices.pdf",
+                     "title":  "MTC-2.3-Torque-Wrenches-and-Torque-Loading-Practices",
+                     "group":  "course-material-mtc-course-notes",
+                     "ext":  "pdf",
+                     "size":  768226,
+                     "sha256":  "4599bd95022ebd5facd4f3225b9f35a1083518547fc4cc458f8516c3d60ecda5",
+                     "modified":  "2026-11-15",
+                     "source":  "https://saaa.asn.au/wp-content/uploads/2020/07/MTC-2.3-Torque-Wrenches-and-Torque-Loading-Practices.pdf",
+                     "online":  {
+                                    "status":  "unchecked"
+                                }
+                 },
+                 {
+                     "path":  "Course Material/MTC Course Notes/MTC-2.4-and-MTC-2.5-Bolts-Screws-Nuts-Washers-and-Quick-Release-Fasteners.pdf",
+                     "title":  "MTC-2.4-and-MTC-2.5-Bolts-Screws-Nuts-Washers-and-Quick-Release-Fasteners",
+                     "group":  "course-material-mtc-course-notes",
+                     "ext":  "pdf",
+                     "size":  2116306,
+                     "sha256":  "ceac7afc59f51bd0c78b2bd1103af9e8b9fb52bd38462f0d32e251d6bc2b6393",
+                     "modified":  "2026-11-16",
+                     "source":  "https://saaa.asn.au/wp-content/uploads/2020/07/MTC-2.4-and-MTC-2.5-Bolts-Screws-Nuts-Washers-and-Quick-Release-Fastners.pdf",
+                     "online":  {
+                                    "status":  "unchecked"
+                                }
+                 },
+                 {
+                     "path":  "Course Material/MTC Course Notes/MTC-2.6-Locking-Devices-Safety-Wiring.pdf",
+                     "title":  "MTC-2.6-Locking-Devices-Safety-Wiring",
+                     "group":  "course-material-mtc-course-notes",
+                     "ext":  "pdf",
+                     "size":  1530252,
+                     "sha256":  "2379cc58b6f5dfd797d338344021d68db63b788d15fc809e90ec304c003f566a",
+                     "modified":  "2026-11-22",
+                     "source":  "https://saaa.asn.au/wp-content/uploads/2020/07/MTC-2.6-Locking-Devices-Safety-Wiring.pdf",
+                     "online":  {
+                                    "status":  "unchecked"
+                                }
+                 },
+                 {
+                     "path":  "Course Material/MTC Course Notes/MTC-2.7-Corrosion-Prevention-and-Control.pdf",
+                     "title":  "MTC-2.7-Corrosion-Prevention-and-Control",
+                     "group":  "course-material-mtc-course-notes",
+                     "ext":  "pdf",
+                     "size":  3028559,
+                     "sha256":  "ddb65f3edd0e7e54cceccf5ceec3a4148181f22c0f51a1d85f520cf5d34cbcc7",
+                     "modified":  "2026-11-22",
+                     "source":  "https://saaa.asn.au/wp-content/uploads/2020/07/MTC-2.7-Corrosion-Prevention-and-Control.pdf",
+                     "online":  {
+                                    "status":  "unchecked"
+                                }
+                 },
+                 {
+                     "path":  "Course Material/MTC Course Notes/MTC-2.8-Aircraft-Painting-and-Refinishing.pdf",
+                     "title":  "MTC-2.8-Aircraft-Painting-and-Refinishing",
+                     "group":  "course-material-mtc-course-notes",
+                     "ext":  "pdf",
+                     "size":  1710074,
+                     "sha256":  "f806c6b31dca6c56f2e4d40187e02e4ac1aa9f9aa56e4b61891ad2158dabe28f",
+                     "modified":  "2026-11-22",
+                     "source":  "https://saaa.asn.au/wp-content/uploads/2020/11/MTC-2.8-Aircraft-Painting-and-Refinshing.pdf",
+                     "online":  {
+                                    "status":  "unchecked"
+                                }
+                 },
+                 {
+                     "path":  "Course Material/MTC Course Notes/MTC-2.9-Sheet-Metal-Basic-Repairs-and-Standard-Practices.pdf",
+                     "title":  "MTC-2.9-Sheet-Metal-Basic-Repairs-and-Standard-Practices",
+                     "group":  "course-material-mtc-course-notes",
+                     "ext":  "pdf",
+                     "size":  1517562,
+                     "sha256":  "72d2aad5d8824f7573ff3fc6ea4ae1ea1784dda83915518a6053848ab6da2add",
+                     "modified":  "2026-11-24",
+                     "source":  "https://saaa.asn.au/wp-content/uploads/2020/07/MTC-2.9-Sheet-Metal-Basic-Repairs-and-Standard-Practices.pdf",
+                     "online":  {
+                                    "status":  "unchecked"
+                                }
+                 },
+                 {
+                     "path":  "Course Material/MTC Course Notes/MTC-3.1-General-Insp-and-Maint-Practices-Flight-Controls.pdf",
+                     "title":  "MTC-3.1-General-Insp-and-Maint-Practices-Flight-Controls",
+                     "group":  "course-material-mtc-course-notes",
+                     "ext":  "pdf",
+                     "size":  1657689,
+                     "sha256":  "c0878b68bface60c85b86a5d4553a6e1ab5742d0bb042c214abb09beb40f4e75",
+                     "modified":  "2026-11-26",
+                     "source":  "https://saaa.asn.au/wp-content/uploads/2025/11/MTC-3.1-General-Insp-and-Maint-Practices-Flight-Controls.pdf",
+                     "online":  {
+                                    "status":  "unchecked"
+                                }
+                 },
+                 {
+                     "path":  "Course Material/MTC Course Notes/MTC-3.2-Flight-Controls-Balancing-and-Rigging.pdf",
+                     "title":  "MTC-3.2-Flight-Controls-Balancing-and-Rigging",
+                     "group":  "course-material-mtc-course-notes",
+                     "ext":  "pdf",
+                     "size":  828349,
+                     "sha256":  "086b8f9f10372ddcf444d022043874532042d495de9000277162d155a0119e4a",
+                     "modified":  "2026-11-26",
+                     "source":  "https://saaa.asn.au/wp-content/uploads/2025/11/MTC-3.2-Flight-Controls-Balanacing-and-Rigging.pdf",
+                     "online":  {
+                                    "status":  "unchecked"
+                                }
+                 },
+                 {
+                     "path":  "Course Material/MTC Course Notes/MTC-4.1-Electrical-Systems-General-Inspection-Maintenance-Practices.pdf",
+                     "title":  "MTC-4.1-Electrical-Systems-General-Inspection-Maintenance-Practices",
+                     "group":  "course-material-mtc-course-notes",
+                     "ext":  "pdf",
+                     "size":  2931068,
+                     "sha256":  "437781223b130e84c7af289c98f345547c57d598a386a9e5fd61f46a357328dd",
+                     "modified":  "2026-11-26",
+                     "source":  "https://saaa.asn.au/wp-content/uploads/2020/07/MTC-4.1-Electrical-Systems-General-Inspection-Maintinance-Practices.pdf",
+                     "online":  {
+                                    "status":  "unchecked"
+                                }
+                 },
+                 {
+                     "path":  "Course Material/MTC Course Notes/MTC-5.1-Landing-Gear-Non-Retractable-and-Inspections.pdf",
+                     "title":  "MTC-5.1-Landing-Gear-Non-Retractable-and-Inspections",
+                     "group":  "course-material-mtc-course-notes",
+                     "ext":  "pdf",
+                     "size":  1505834,
+                     "sha256":  "bdb3081069ff6aa2ea8d4b0c6cea04c0debae9953d291d62e37956b024b26f40",
+                     "modified":  "2026-11-26",
+                     "source":  "https://saaa.asn.au/wp-content/uploads/2020/11/MTC-5.1-Landing-Gear-Non-Retractable-and-Inspections.pdf",
+                     "online":  {
+                                    "status":  "unchecked"
+                                }
+                 },
+                 {
+                     "path":  "Course Material/MTC Course Notes/MTC-5.2-Wheels-Bearings-Tyres-Brake-Systems.pdf",
+                     "title":  "MTC-5.2-Wheels-Bearings-Tyres-Brake-Systems",
+                     "group":  "course-material-mtc-course-notes",
+                     "ext":  "pdf",
+                     "size":  1523231,
+                     "sha256":  "8defcb88c48b30c6d378e8ab9e4df8307b341d92fdc829fdc9dbebd2d3e77e72",
+                     "modified":  "2026-11-26",
+                     "source":  "https://saaa.asn.au/wp-content/uploads/2020/07/MTC-5.2-Wheels-Bearings-Tyres-Brake-Systems.pdf",
+                     "online":  {
+                                    "status":  "unchecked"
+                                }
+                 },
+                 {
+                     "path":  "Course Material/MTC Course Notes/MTC-5.3-Fuel-System-and-Components.pdf",
+                     "title":  "MTC-5.3-Fuel-System-and-Components",
+                     "group":  "course-material-mtc-course-notes",
+                     "ext":  "pdf",
+                     "size":  710119,
+                     "sha256":  "fad7aeae283241f145a3bd033fa07d9eb707f1104398c9329a7a43d044aa8dcd",
+                     "modified":  "2026-11-27",
+                     "source":  "https://saaa.asn.au/wp-content/uploads/2020/07/MTC-5.3-Fuel-System-and-Components.pdf",
+                     "online":  {
+                                    "status":  "unchecked"
+                                }
+                 },
+                 {
+                     "path":  "Course Material/MTC Course Notes/MTC-6.1-6.2-Gen-Insp-Maint-Practices-Engine-Condition-Monitoring.pdf",
+                     "title":  "MTC-6.1-6.2-Gen-Insp-Maint-Practices-Engine-Condition-Monitoring",
+                     "group":  "course-material-mtc-course-notes",
+                     "ext":  "pdf",
+                     "size":  1247729,
+                     "sha256":  "ec7e60e9ea39d86d7a1b2fe8093967b7e3cadf697cc04473e88f494c1714d008",
+                     "modified":  "2026-11-27",
+                     "source":  "https://saaa.asn.au/wp-content/uploads/2020/07/MTC-6.1-6.2-Gen-Insp-Maint-Practices-Engine-Condition-Monitoring.pdf",
+                     "online":  {
+                                    "status":  "unchecked"
+                                }
+                 },
+                 {
+                     "path":  "Course Material/MTC Course Notes/MTC-6.3-Engine-Controls-Rigging-Inspections-and-Maintenance-Practices.pdf",
+                     "title":  "MTC-6.3-Engine-Controls-Rigging-Inspections-and-Maintenance-Practices",
+                     "group":  "course-material-mtc-course-notes",
+                     "ext":  "pdf",
+                     "size":  554823,
+                     "sha256":  "50dbfdcf9cfaa6920b1028d5a0e556b3cf5dc1c0610fd95f67bfb420b4196128",
+                     "modified":  "2026-11-27",
+                     "source":  "https://saaa.asn.au/wp-content/uploads/2020/07/MTC-6.3-Engine-Controls-Rigging-Inspections-and-Maintenace-Practices.pdf",
+                     "online":  {
+                                    "status":  "unchecked"
+                                }
+                 },
+                 {
+                     "path":  "Course Material/MTC Course Notes/MTC-6.4-Propellers-General-Inspection-and-Standard-Maintenance-Practices.pdf",
+                     "title":  "MTC-6.4-Propellers-General-Inspection-and-Standard-Maintenance-Practices",
+                     "group":  "course-material-mtc-course-notes",
+                     "ext":  "pdf",
+                     "size":  662012,
+                     "sha256":  "7521329abef8047b8b50f5a06f970acef48c4220b3c1242533adfebf9a7e3a50",
+                     "modified":  "2026-12-07",
+                     "source":  "https://saaa.asn.au/wp-content/uploads/2026/09/MTC-6.4-Propellers-General-Inspection-and-Standard-Maintenace-Practices.pdf",
+                     "online":  {
+                                    "status":  "unchecked"
+                                }
+                 },
+                 {
+                     "path":  "Course Material/Reference Material/CASA Human Factors Resource Guide for Engineers 2013.pdf",
+                     "title":  "CASA Human Factors Resource Guide for Engineers 2013",
+                     "group":  "course-material-reference-material",
+                     "ext":  "pdf",
+                     "size":  9063882,
+                     "sha256":  "58cf9b3ad205d9cbc995e42e6c25fa541a6858dd09c5579ad30876ab8a394adc",
+                     "modified":  "2026-11-15",
+                     "source":  null,
+                     "online":  {
+                                    "status":  "none"
+                                }
+                 },
+                 {
+                     "path":  "Course Material/Reference Material/CASA Human Factors Workbook for Engineers 2013.pdf",
+                     "title":  "CASA Human Factors Workbook for Engineers 2013",
+                     "group":  "course-material-reference-material",
+                     "ext":  "pdf",
+                     "size":  1779066,
+                     "sha256":  "2589a87e94c184bf7544ef4ee195c585c957fe79f8411a7c0487fc3e568778ba",
+                     "modified":  "2026-12-07",
+                     "source":  null,
+                     "online":  {
+                                    "status":  "none"
+                                }
+                 },
+                 {
+                     "path":  "Course Material/Reference Material/Eaton Switch Training Manual.pdf",
+                     "title":  "Eaton Switch Training Manual",
+                     "group":  "course-material-reference-material",
+                     "ext":  "pdf",
+                     "size":  284089,
+                     "sha256":  "5e93970f945a586164411d6958db0a30437470251850195569bb5836d9ba62bc",
+                     "modified":  "2026-12-07",
+                     "source":  null,
+                     "online":  {
+                                    "status":  "none"
+                                }
+                 },
+                 {
+                     "path":  "Course Material/Reference Material/FAA AC 20-97B Chg 1 Aircraft Tire Maintenance.pdf",
+                     "title":  "FAA AC 20-97B Chg 1 Aircraft Tire Maintenance",
+                     "group":  "course-material-reference-material",
+                     "ext":  "pdf",
+                     "size":  446191,
+                     "sha256":  "ca75b9566907b09a450640713648759a7fbf00204fbebbe57a89b21574f490bc",
+                     "modified":  "2026-12-07",
+                     "source":  "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_20-97B_Chg_1.pdf",
+                     "online":  {
+                                    "status":  "unchecked"
+                                }
+                 },
+                 {
+                     "path":  "Course Material/Reference Material/FAA AC 43.13-1B Chg 1 Aircraft Inspection and Repair.pdf",
+                     "title":  "FAA AC 43.13-1B Chg 1 Aircraft Inspection and Repair",
+                     "group":  "course-material-reference-material",
+                     "ext":  "pdf",
+                     "size":  21101662,
+                     "sha256":  "8dc99dd41334381b287ae02d03dc29928d9eacb1035b67aa24c5a0525324ee73",
+                     "modified":  "2026-11-22",
+                     "source":  "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_43.13-1B_w-chg1.pdf",
+                     "online":  {
+                                    "status":  "unchecked"
+                                }
+                 },
+                 {
+                     "path":  "Course Material/Reference Material/FAA AC 43-4B Corrosion Control for Aircraft.pdf",
+                     "title":  "FAA AC 43-4B Corrosion Control for Aircraft",
+                     "group":  "course-material-reference-material",
+                     "ext":  "pdf",
+                     "size":  6306555,
+                     "sha256":  "465aad3c58f01c11d45b54f5e8e344bfcac69d2f169c55d3fcf0183b744a0489",
+                     "modified":  "2026-11-22",
+                     "source":  "https://www.faa.gov/documentLibrary/media/Advisory_Circular/AC_43-4B.pdf",
+                     "online":  {
+                                    "status":  "unchecked"
+                                }
+                 },
+                 {
+                     "path":  "Course Material/Reference Material/FAA-H-8083-30B AMT Handbook - General.pdf",
+                     "title":  "FAA-H-8083-30B AMT Handbook - General",
+                     "group":  "course-material-reference-material",
+                     "ext":  "pdf",
+                     "size":  92539602,
+                     "sha256":  "0a39c01bbc454e77a49813cf27e2ef291756fa7111d9308bc290cd0eb71616fd",
+                     "modified":  "2026-11-25",
+                     "source":  "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation",
+                     "online":  {
+                                    "status":  "unchecked"
+                                }
+                 },
+                 {
+                     "path":  "Course Material/Reference Material/FAA-H-8083-31B AMT Handbook - Airframe.pdf",
+                     "title":  "FAA-H-8083-31B AMT Handbook - Airframe",
+                     "group":  "course-material-reference-material",
+                     "ext":  "pdf",
+                     "size":  111959636,
+                     "sha256":  "e5adb2696b545344b42bf7bf93c113ea94ff1456e8f8f772a6b6b02e243c4f13",
+                     "modified":  "2026-11-24",
+                     "source":  "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation",
+                     "online":  {
+                                    "status":  "unchecked"
+                                }
+                 },
+                 {
+                     "path":  "Course Material/Reference Material/FAA-H-8083-32B AMT Handbook - Powerplant.pdf",
+                     "title":  "FAA-H-8083-32B AMT Handbook - Powerplant",
+                     "group":  "course-material-reference-material",
+                     "ext":  "pdf",
+                     "size":  214668861,
+                     "sha256":  "7fe4ee09e6593af9307df1d1088d93be39ffa3839ad376ed975c0c952a066eb2",
+                     "modified":  "2026-12-07",
+                     "source":  "https://www.faa.gov/regulations_policies/handbooks_manuals/aviation",
+                     "online":  {
+                                    "status":  "unchecked"
+                                }
+                 },
+                 {
+                     "path":  "Course Material/Reference Material/Goodyear Aviation Tire Care and Maintenance 2025.pdf",
+                     "title":  "Goodyear Aviation Tire Care and Maintenance 2025",
+                     "group":  "course-material-reference-material",
+                     "ext":  "pdf",
+                     "size":  2528401,
+                     "sha256":  "b279328eb7679f6cc93af90c815642a29cbe11fa8adae60846c4618921a2111f",
+                     "modified":  "2026-12-07",
+                     "source":  null,
+                     "online":  {
+                                    "status":  "none"
+                                }
+                 },
+                 {
+                     "path":  "Course Material/Reference Material/Grove ICA 13046-11 Main Wheels and Brakes.pdf",
+                     "title":  "Grove ICA 13046-11 Main Wheels and Brakes",
+                     "group":  "course-material-reference-material",
+                     "ext":  "pdf",
+                     "size":  1230799,
+                     "sha256":  "32c507e98f3be3803361d0642181a746b87d8f762e93b48534aadfff6f5adf3b",
+                     "modified":  "2026-12-07",
+                     "source":  null,
+                     "online":  {
+                                    "status":  "none"
+                                }
+                 },
+                 {
+                     "path":  "Course Material/Reference Material/NAVEDTRA 14315 Aviation Structural Mechanic (AM).pdf",
+                     "title":  "NAVEDTRA 14315 Aviation Structural Mechanic (AM)",
+                     "group":  "course-material-reference-material",
+                     "ext":  "pdf",
+                     "size":  26961188,
+                     "sha256":  "f17ac297ccb6a7c09e20751bfef0272e695a8513adb7fdc738cf16e1d608f778",
+                     "modified":  "2026-11-22",
+                     "source":  null,
+                     "online":  {
+                                    "status":  "none"
+                                }
+                 },
+                 {
+                     "path":  "Course Material/Reference Material/Pan Abrasives Blasting Abrasives Manual.pdf",
+                     "title":  "Pan Abrasives Blasting Abrasives Manual",
+                     "group":  "course-material-reference-material",
+                     "ext":  "pdf",
+                     "size":  2419989,
+                     "sha256":  "ce3ef273e9d73f6322dce42d0ff885211a871de90fd980685ab81efc896727ff",
+                     "modified":  "2026-11-22",
+                     "source":  null,
+                     "online":  {
+                                    "status":  "none"
+                                }
+                 },
+                 {
+                     "path":  "Course Material/Reference Material/SAAA IP 2.1.01-001 Amateur-Built Experimental Aircraft.pdf",
+                     "title":  "SAAA IP 2.1.01-001 Amateur-Built Experimental Aircraft",
+                     "group":  "course-material-reference-material",
+                     "ext":  "pdf",
+                     "size":  451416,
+                     "sha256":  "fe7f0a634b31cd7736aeed0f60478c07b0d01b0344d8157e39c79c4a236768b2",
+                     "modified":  "2026-11-15",
+                     "source":  "https://saaa.asn.au/wp-content/uploads/2018/03/IP-2.1.01-001-Information-Paper-Amateur-Built-Experimental-Aircraft.pdf",
+                     "online":  {
+                                    "status":  "unchecked"
+                                }
+                 },
+                 {
+                     "path":  "Course Material/Reference Material/T.O. 1-1A-8 Structural Hardware.pdf",
+                     "title":  "T.O. 1-1A-8 Structural Hardware",
+                     "group":  "course-material-reference-material",
+                     "ext":  "pdf",
+                     "size":  22658111,
+                     "sha256":  "1b54c35582ca9d22e1c05e22df6789b8a8976c9217b9d5f1b615d603db26d35f",
+                     "modified":  "2026-11-22",
+                     "source":  null,
+                     "online":  {
+                                    "status":  "none"
+                                }
+                 },
+                 {
+                     "path":  "CASA Material/Advisory Circulars/AC_1-04.pdf",
+                     "title":  "AC 1-04",
+                     "group":  "casa-material-advisory-circulars",
+                     "ext":  "pdf",
+                     "size":  333844,
+                     "sha256":  "4b41a2165920249a3b3e3b014277bae16c79c5b95bb38855765048c38c7d69ef",
+                     "modified":  "2026-11-14",
+                     "source":  "https://www.casa.gov.au/search-centre/advisory-circulars",
+                     "online":  {
+                                    "status":  "manual"
+                                }
+                 },
+                 {
+                     "path":  "CASA Material/Advisory Circulars/AC_20-03.pdf",
+                     "title":  "AC 20-03",
+                     "group":  "casa-material-advisory-circulars",
+                     "ext":  "pdf",
+                     "size":  657684,
+                     "sha256":  "e375e2e3e923901bf33737fbed2adef7fb296f2221a06942ea42521812050f0a",
+                     "modified":  "2026-11-14",
+                     "source":  "https://www.casa.gov.au/search-centre/advisory-circulars",
+                     "online":  {
+                                    "status":  "manual"
+                                }
+                 },
+                 {
+                     "path":  "CASA Material/Advisory Circulars/AC_20-06.pdf",
+                     "title":  "AC 20-06",
+                     "group":  "casa-material-advisory-circulars",
+                     "ext":  "pdf",
+                     "size":  383417,
+                     "sha256":  "c723c15e9f39910e90ce8bf831c3633d4da8f09bc3a9f8d967512d0ed00c33eb",
+                     "modified":  "2026-11-14",
+                     "source":  "https://www.casa.gov.au/search-centre/advisory-circulars",
+                     "online":  {
+                                    "status":  "manual"
+                                }
+                 },
+                 {
+                     "path":  "CASA Material/Advisory Circulars/AC_21-01.pdf",
+                     "title":  "AC 21-01",
+                     "group":  "casa-material-advisory-circulars",
+                     "ext":  "pdf",
+                     "size":  69092,
+                     "sha256":  "8f0526703f0f6045ad6ee4b1bf6dd0dd71e7f43bf9b823ac2974232046494219",
+                     "modified":  "2026-11-14",
+                     "source":  "https://www.casa.gov.au/search-centre/advisory-circulars",
+                     "online":  {
+                                    "status":  "manual"
+                                }
+                 },
+                 {
+                     "path":  "CASA Material/Advisory Circulars/AC_21-02.pdf",
+                     "title":  "AC 21-02",
+                     "group":  "casa-material-advisory-circulars",
+                     "ext":  "pdf",
+                     "size":  521944,
+                     "sha256":  "a7d22ff528af57cec5de05ac68cc426ae46ba26c44c0633dabb4d70eec545393",
+                     "modified":  "2026-11-14",
+                     "source":  "https://www.casa.gov.au/search-centre/advisory-circulars",
+                     "online":  {
+                                    "status":  "manual"
+                                }
+                 },
+                 {
+                     "path":  "CASA Material/Advisory Circulars/AC_21-03.pdf",
+                     "title":  "AC 21-03",
+                     "group":  "casa-material-advisory-circulars",
+                     "ext":  "pdf",
+                     "size":  332605,
+                     "sha256":  "2ade84b4b42fc1b44a6d203fdd2458866ce056a72d9afd406ba962bd5abf43be",
+                     "modified":  "2026-11-14",
+                     "source":  "https://www.casa.gov.au/search-centre/advisory-circulars",
+                     "online":  {
+                                    "status":  "manual"
+                                }
+                 },
+                 {
+                     "path":  "CASA Material/Advisory Circulars/AC_21-04.pdf",
+                     "title":  "AC 21-04",
+                     "group":  "casa-material-advisory-circulars",
+                     "ext":  "pdf",
+                     "size":  1018404,
+                     "sha256":  "0d6bf4aa7316472531671f80c0443b3933aca9de6fe86b6b459fc679293b2c7b",
+                     "modified":  "2026-11-14",
+                     "source":  "https://www.casa.gov.au/search-centre/advisory-circulars",
+                     "online":  {
+                                    "status":  "manual"
+                                }
+                 },
+                 {
+                     "path":  "CASA Material/Advisory Circulars/AC_21-08.pdf",
+                     "title":  "AC 21-08",
+                     "group":  "casa-material-advisory-circulars",
+                     "ext":  "pdf",
+                     "size":  888745,
+                     "sha256":  "5fda0d3f55f69b281c7342b7fb8b60acc46a34dcab1b7295c10a1a596c9db48c",
+                     "modified":  "2026-11-14",
+                     "source":  "https://www.casa.gov.au/search-centre/advisory-circulars",
+                     "online":  {
+                                    "status":  "manual"
+                                }
+                 },
+                 {
+                     "path":  "CASA Material/Advisory Circulars/AC_21-09.pdf",
+                     "title":  "AC 21-09",
+                     "group":  "casa-material-advisory-circulars",
+                     "ext":  "pdf",
+                     "size":  383078,
+                     "sha256":  "d6198a5269e17f6ddef5d34c56d43d9db49bb3cb68a0b3b826ec0935ffd17a80",
+                     "modified":  "2026-11-14",
+                     "source":  "https://www.casa.gov.au/search-centre/advisory-circulars",
+                     "online":  {
+                                    "status":  "manual"
+                                }
+                 },
+                 {
+                     "path":  "CASA Material/Advisory Circulars/AC_21-10.pdf",
+                     "title":  "AC 21-10",
+                     "group":  "casa-material-advisory-circulars",
+                     "ext":  "pdf",
+                     "size":  682873,
+                     "sha256":  "d06ae1263c75a46341d80ca6a4d966b00e9b98bcacfef6a4a7811290bdce3d65",
+                     "modified":  "2026-11-14",
+                     "source":  "https://www.casa.gov.au/search-centre/advisory-circulars",
+                     "online":  {
+                                    "status":  "manual"
+                                }
+                 },
+                 {
+                     "path":  "CASA Material/Advisory Circulars/AC_21-11.pdf",
+                     "title":  "AC 21-11",
+                     "group":  "casa-material-advisory-circulars",
+                     "ext":  "pdf",
+                     "size":  808110,
+                     "sha256":  "e839ef5f919415ad0adb34b941897027ac1799bcd7195518e7f40e1bc2b5c6f2",
+                     "modified":  "2026-11-14",
+                     "source":  "https://www.casa.gov.au/search-centre/advisory-circulars",
+                     "online":  {
+                                    "status":  "manual"
+                                }
+                 },
+                 {
+                     "path":  "CASA Material/Advisory Circulars/AC_21-12.pdf",
+                     "title":  "AC 21-12",
+                     "group":  "casa-material-advisory-circulars",
+                     "ext":  "pdf",
+                     "size":  1173739,
+                     "sha256":  "5316018c352c31834b4c6a4703ba637343e5ae85a984b806d4ddc6cfacfe780c",
+                     "modified":  "2026-11-14",
+                     "source":  "https://www.casa.gov.au/search-centre/advisory-circulars",
+                     "online":  {
+                                    "status":  "manual"
+                                }
+                 },
+                 {
+                     "path":  "CASA Material/Advisory Circulars/AC_21-16.pdf",
+                     "title":  "AC 21-16",
+                     "group":  "casa-material-advisory-circulars",
+                     "ext":  "pdf",
+                     "size":  55101,
+                     "sha256":  "51cb929476a38bc6e8b6aa586fdef97ae669926b28f5c10601ef423ed4274dd4",
+                     "modified":  "2026-11-14",
+                     "source":  "https://www.casa.gov.au/search-centre/advisory-circulars",
+                     "online":  {
+                                    "status":  "manual"
+                                }
+                 },
+                 {
+                     "path":  "CASA Material/Advisory Circulars/AC_21-28.pdf",
+                     "title":  "AC 21-28",
+                     "group":  "casa-material-advisory-circulars",
+                     "ext":  "pdf",
+                     "size":  859742,
+                     "sha256":  "121285c6a42d57373c4bd3fb78ff1c5bc86abd625426fc85ce52637466549f42",
+                     "modified":  "2026-11-14",
+                     "source":  "https://www.casa.gov.au/search-centre/advisory-circulars",
+                     "online":  {
+                                    "status":  "manual"
+                                }
+                 },
+                 {
+                     "path":  "CASA Material/Advisory Circulars/AC_21-29.pdf",
+                     "title":  "AC 21-29",
+                     "group":  "casa-material-advisory-circulars",
+                     "ext":  "pdf",
+                     "size":  842202,
+                     "sha256":  "fed07df1fe01346ccb2206d8e1245ea33614882085c700c59cde5098eb2fdefe",
+                     "modified":  "2026-11-14",
+                     "source":  "https://www.casa.gov.au/search-centre/advisory-circulars",
+                     "online":  {
+                                    "status":  "manual"
+                                }
+                 },
+                 {
+                     "path":  "CASA Material/Advisory Circulars/AC_39-01.pdf",
+                     "title":  "AC 39-01",
+                     "group":  "casa-material-advisory-circulars",
+                     "ext":  "pdf",
+                     "size":  441427,
+                     "sha256":  "67c160dabfe4eb430411e958f3c8a5bce955b22dc8d0c315483a814cdf5d3ac9",
+                     "modified":  "2026-11-14",
+                     "source":  "https://www.casa.gov.au/search-centre/advisory-circulars",
+                     "online":  {
+                                    "status":  "manual"
+                                }
+                 },
+                 {
+                     "path":  "CASA Material/Advisory Circulars/AC_42-03.pdf",
+                     "title":  "AC 42-03",
+                     "group":  "casa-material-advisory-circulars",
+                     "ext":  "pdf",
+                     "size":  651586,
+                     "sha256":  "3f44d4ea34d39cbbdc84696510360d3f3ea049ce07d667153da0fdd441f9e5f2",
+                     "modified":  "2026-11-14",
+                     "source":  "https://www.casa.gov.au/search-centre/advisory-circulars",
+                     "online":  {
+                                    "status":  "manual"
+                                }
+                 },
+                 {
+                     "path":  "CASA Material/Advisory Circulars/AC_61-07.pdf",
+                     "title":  "AC 61-07",
+                     "group":  "casa-material-advisory-circulars",
+                     "ext":  "pdf",
+                     "size":  533320,
+                     "sha256":  "7fe1bb663ed851fadfceb89f06c3d1a6bab5fce9da582a12587a6c7137d41253",
+                     "modified":  "2026-11-14",
+                     "source":  "https://www.casa.gov.au/search-centre/advisory-circulars",
+                     "online":  {
+                                    "status":  "manual"
+                                }
+                 },
+                 {
+                     "path":  "CASA Material/Airworthiness Bulletins/AWB_00-023_Issue1_Weighing_preparations.pdf",
+                     "title":  "AWB 00-023 Issue1 Weighing preparations",
+                     "group":  "casa-material-airworthiness-bulletins",
+                     "ext":  "pdf",
+                     "size":  204086,
+                     "sha256":  "fb354ca0188fe168b28b59c8144d06d6a05ba005f368441298115cb9daff3f59",
+                     "modified":  "2026-11-14",
+                     "source":  "https://www.casa.gov.au/search-centre/airworthiness-bulletins",
+                     "online":  {
+                                    "status":  "manual"
+                                }
+                 },
+                 {
+                     "path":  "CASA Material/Airworthiness Bulletins/AWB_02-011_Issue2_Timber_plywood_adhesives.pdf",
+                     "title":  "AWB 02-011 Issue2 Timber plywood adhesives",
+                     "group":  "casa-material-airworthiness-bulletins",
+                     "ext":  "pdf",
+                     "size":  187345,
+                     "sha256":  "88724a6aeac1cec492809b9d8482061840b065df8c65cf9c663fd36bc34ca25b",
+                     "modified":  "2026-11-14",
+                     "source":  "https://www.casa.gov.au/search-centre/airworthiness-bulletins",
+                     "online":  {
+                                    "status":  "manual"
+                                }
+                 },
+                 {
+                     "path":  "CASA Material/Airworthiness Bulletins/AWB_02-045_Issue9_Approval_of_maintenance_data.pdf",
+                     "title":  "AWB 02-045 Issue9 Approval of maintenance data",
+                     "group":  "casa-material-airworthiness-bulletins",
+                     "ext":  "pdf",
+                     "size":  131890,
+                     "sha256":  "a34c59fe14118df41a71e9fa8239e645bae8baa31ca219f7328ad633b9246ca4",
+                     "modified":  "2026-11-14",
+                     "source":  "https://www.casa.gov.au/search-centre/airworthiness-bulletins",
+                     "online":  {
+                                    "status":  "manual"
+                                }
+                 },
+                 {
+                     "path":  "CASA Material/Airworthiness Bulletins/AWB_34-008_Issue3_Calibration_of_compasses.pdf",
+                     "title":  "AWB 34-008 Issue3 Calibration of compasses",
+                     "group":  "casa-material-airworthiness-bulletins",
+                     "ext":  "pdf",
+                     "size":  373133,
+                     "sha256":  "20ce87c0805191af29bea9348c376defe69eb339d3db869b61ed53e9d5a5f557",
+                     "modified":  "2026-11-14",
+                     "source":  "https://www.casa.gov.au/search-centre/airworthiness-bulletins",
+                     "online":  {
+                                    "status":  "manual"
+                                }
+                 },
+                 {
+                     "path":  "CASA Material/Airworthiness Bulletins/AWB_51-001_Issue1_Aircraft_fabric_coverings.pdf",
+                     "title":  "AWB 51-001 Issue1 Aircraft fabric coverings",
+                     "group":  "casa-material-airworthiness-bulletins",
+                     "ext":  "pdf",
+                     "size":  79210,
+                     "sha256":  "0b4f1b92d028654e3a05e94a19c8a4449719dcddd2aacf7cd678ac1392fdcf3e",
+                     "modified":  "2026-12-07",
+                     "source":  "https://www.casa.gov.au/search-centre/airworthiness-bulletins",
+                     "online":  {
+                                    "status":  "manual"
+                                }
+                 },
+                 {
+                     "path":  "CASA Material/CAAPs/CAAP_100.5-01.pdf",
+                     "title":  "CAAP 100.5-01",
+                     "group":  "casa-material-caaps",
+                     "ext":  "pdf",
+                     "size":  420224,
+                     "sha256":  "090c8ea1b70c7b41ee048de6d3bd260e0cd288a4428ffa2eeb67fe6c609e3652",
+                     "modified":  "2026-11-14",
+                     "source":  "https://www.casa.gov.au/search-centre/civil-aviation-advisory-publications",
+                     "online":  {
+                                    "status":  "manual"
+                                }
+                 },
+                 {
+                     "path":  "CASA Material/CAAPs/CAAP_100.5-01_annexA.docx",
+                     "title":  "CAAP 100.5-01 annexA",
+                     "group":  "casa-material-caaps",
+                     "ext":  "docx",
+                     "size":  27739,
+                     "sha256":  "04ee173ec8335efd7b9f35d27179c715cc993ff0b13b668a6bfa822f85599a90",
+                     "modified":  "2026-11-14",
+                     "source":  "https://www.casa.gov.au/search-centre/civil-aviation-advisory-publications",
+                     "online":  {
+                                    "status":  "manual"
+                                }
+                 },
+                 {
+                     "path":  "CASA Material/CAAPs/CAAP_100.5-01_annexB.docx",
+                     "title":  "CAAP 100.5-01 annexB",
+                     "group":  "casa-material-caaps",
+                     "ext":  "docx",
+                     "size":  22200,
+                     "sha256":  "d752b0835255e816fbd772b7e4339ea51cffcf0d4a3ae4f8bcf5e12632c1019e",
+                     "modified":  "2026-11-14",
+                     "source":  "https://www.casa.gov.au/search-centre/civil-aviation-advisory-publications",
+                     "online":  {
+                                    "status":  "manual"
+                                }
+                 },
+                 {
+                     "path":  "CASA Material/CAAPs/CAAP_100.5-01_annexC.docx",
+                     "title":  "CAAP 100.5-01 annexC",
+                     "group":  "casa-material-caaps",
+                     "ext":  "docx",
+                     "size":  29977,
+                     "sha256":  "7a940ced1e6cbe7c43cdb64abf99903d538c8d93bae2d054e310483209cd1c16",
+                     "modified":  "2026-11-14",
+                     "source":  "https://www.casa.gov.au/search-centre/civil-aviation-advisory-publications",
+                     "online":  {
+                                    "status":  "manual"
+                                }
+                 },
+                 {
+                     "path":  "CASA Material/CAAPs/CAAP_33-2.pdf",
+                     "title":  "CAAP 33-2",
+                     "group":  "casa-material-caaps",
+                     "ext":  "pdf",
+                     "size":  673516,
+                     "sha256":  "3e5ac849906c4991cfc07cec6ef22f4a31ce1240bc46fce17df2095d60e63d08",
+                     "modified":  "2026-11-14",
+                     "source":  "https://www.casa.gov.au/search-centre/civil-aviation-advisory-publications",
+                     "online":  {
+                                    "status":  "manual"
+                                }
+                 },
+                 {
+                     "path":  "CASA Material/CAAPs/CAAP_39-2.pdf",
+                     "title":  "CAAP 39-2",
+                     "group":  "casa-material-caaps",
+                     "ext":  "pdf",
+                     "size":  297815,
+                     "sha256":  "a66c783b30142913e58a42b8868719edeaa6750ec41eefd6ca284008b9ab7ec8",
+                     "modified":  "2026-11-14",
+                     "source":  "https://www.casa.gov.au/search-centre/civil-aviation-advisory-publications",
+                     "online":  {
+                                    "status":  "manual"
+                                }
+                 },
+                 {
+                     "path":  "CASA Material/CAAPs/CAAP_41-02_Class_B_maintenance_requirements.pdf",
+                     "title":  "CAAP 41-02 Class B maintenance requirements",
+                     "group":  "casa-material-caaps",
+                     "ext":  "pdf",
+                     "size":  305370,
+                     "sha256":  "007172d5b191bc95664ad2cec08c191a08ef56d1ac9fd30b9a356dfa8d3150c8",
+                     "modified":  "2026-11-14",
+                     "source":  "https://www.casa.gov.au/search-centre/civil-aviation-advisory-publications",
+                     "online":  {
+                                    "status":  "manual"
+                                }
+                 },
+                 {
+                     "path":  "CASA Material/CAAPs/CAAP_42B-01_CASA_maintenance_schedule.pdf",
+                     "title":  "CAAP 42B-01 CASA maintenance schedule",
+                     "group":  "casa-material-caaps",
+                     "ext":  "pdf",
+                     "size":  642491,
+                     "sha256":  "27e5b3af026b1186814764aefc9916f2904f7380677cf3fa388be2aafcdd9bd7",
+                     "modified":  "2026-11-14",
+                     "source":  "https://www.casa.gov.au/search-centre/civil-aviation-advisory-publications",
+                     "online":  {
+                                    "status":  "manual"
+                                }
+                 },
+                 {
+                     "path":  "CASA Material/CAAPs/CAAP_42L-01_Inspection_after_abnormal_loads.pdf",
+                     "title":  "CAAP 42L-01 Inspection after abnormal loads",
+                     "group":  "casa-material-caaps",
+                     "ext":  "pdf",
+                     "size":  327630,
+                     "sha256":  "e4e1c19669c4ee4a080a1bfbfb3f8903dff57379bc6e6727e06eee9ad695204f",
+                     "modified":  "2026-11-14",
+                     "source":  "https://www.casa.gov.au/search-centre/civil-aviation-advisory-publications",
+                     "online":  {
+                                    "status":  "manual"
+                                }
+                 },
+                 {
+                     "path":  "CASA Material/CAAPs/CAAP_42M-01_Approved_system_of_maintenance_Class_A.pdf",
+                     "title":  "CAAP 42M-01 Approved system of maintenance Class A",
+                     "group":  "casa-material-caaps",
+                     "ext":  "pdf",
+                     "size":  557012,
+                     "sha256":  "e30adc8b3f64badc16c6b6cb0d49f8a289053432541a8836292de82ce771ea1b",
+                     "modified":  "2026-11-14",
+                     "source":  "https://www.casa.gov.au/search-centre/civil-aviation-advisory-publications",
+                     "online":  {
+                                    "status":  "manual"
+                                }
+                 },
+                 {
+                     "path":  "CASA Material/CAAPs/CAAP_42V-01_Magnetic_particle_inspection.pdf",
+                     "title":  "CAAP 42V-01 Magnetic particle inspection",
+                     "group":  "casa-material-caaps",
+                     "ext":  "pdf",
+                     "size":  326994,
+                     "sha256":  "6835276040cefd9189ac5440f0920978bc2493a8dff3fc91f1aa5f3de332445e",
+                     "modified":  "2026-11-14",
+                     "source":  "https://www.casa.gov.au/search-centre/civil-aviation-advisory-publications",
+                     "online":  {
+                                    "status":  "manual"
+                                }
+                 },
+                 {
+                     "path":  "CASA Material/CAAPs/CAAP_42W-02_Authorised_release_certificate.pdf",
+                     "title":  "CAAP 42W-02 Authorised release certificate",
+                     "group":  "casa-material-caaps",
+                     "ext":  "pdf",
+                     "size":  447700,
+                     "sha256":  "32f2225d1335f8f4e696b21af3c4f5c16c7f705b094ab2846d83224cada70a2c",
+                     "modified":  "2026-11-14",
+                     "source":  "https://www.casa.gov.au/search-centre/civil-aviation-advisory-publications",
+                     "online":  {
+                                    "status":  "manual"
+                                }
+                 },
+                 {
+                     "path":  "CASA Material/CAAPs/CAAP_42ZC-01_Pilot_maintenance_schedule_guidance.pdf",
+                     "title":  "CAAP 42ZC-01 Pilot maintenance schedule guidance",
+                     "group":  "casa-material-caaps",
+                     "ext":  "pdf",
+                     "size":  317602,
+                     "sha256":  "180db0b3084cb518d523562d754c5387abe33ae0bead05158892763436a283d2",
+                     "modified":  "2026-11-14",
+                     "source":  "https://www.casa.gov.au/search-centre/civil-aviation-advisory-publications",
+                     "online":  {
+                                    "status":  "manual"
+                                }
+                 },
+                 {
+                     "path":  "CASA Material/CAAPs/CAAP_42ZC-02_Maintenance_of_amateur_built_aircraft.pdf",
+                     "title":  "CAAP 42ZC-02 Maintenance of amateur built aircraft",
+                     "group":  "casa-material-caaps",
+                     "ext":  "pdf",
+                     "size":  519072,
+                     "sha256":  "43b65eabe1c563062e38b3847e6d03de1e6cf5b7fe21ea38b7a6987277a18424",
+                     "modified":  "2026-11-14",
+                     "source":  "https://www.casa.gov.au/search-centre/civil-aviation-advisory-publications",
+                     "online":  {
+                                    "status":  "manual"
+                                }
+                 },
+                 {
+                     "path":  "CASA Material/CAAPs/CAAP_42ZV-01_Maintenance_control_manual.pdf",
+                     "title":  "CAAP 42ZV-01 Maintenance control manual",
+                     "group":  "casa-material-caaps",
+                     "ext":  "pdf",
+                     "size":  278452,
+                     "sha256":  "bbd540222f1696a010b2ba7edbe057d013944f355cb5e599d097e0a8de4c0a5c",
+                     "modified":  "2026-11-14",
+                     "source":  "https://www.casa.gov.au/search-centre/civil-aviation-advisory-publications",
+                     "online":  {
+                                    "status":  "manual"
+                                }
+                 },
+                 {
+                     "path":  "CASA Material/CAAPs/CAAP_43-01_Annex_A_Supplementary_Part1.docx",
+                     "title":  "CAAP 43-01 Annex A Supplementary Part1",
+                     "group":  "casa-material-caaps",
+                     "ext":  "docx",
+                     "size":  270585,
+                     "sha256":  "aa49026063ef01b0069bb6e66b39c76437f1aa414172ece43d9837580ab2783b",
+                     "modified":  "2026-11-14",
+                     "source":  "https://www.casa.gov.au/search-centre/civil-aviation-advisory-publications",
+                     "online":  {
+                                    "status":  "manual"
+                                }
+                 },
+                 {
+                     "path":  "CASA Material/CAAPs/CAAP_43-01_Annex_B_Supplementary_Part2.docx",
+                     "title":  "CAAP 43-01 Annex B Supplementary Part2",
+                     "group":  "casa-material-caaps",
+                     "ext":  "docx",
+                     "size":  271906,
+                     "sha256":  "3139be29cbfd2fc8cf51d60441b6a619856b3fd7d99ab02183f6fff14cf2a42e",
+                     "modified":  "2026-11-14",
+                     "source":  "https://www.casa.gov.au/search-centre/civil-aviation-advisory-publications",
+                     "online":  {
+                                    "status":  "manual"
+                                }
+                 },
+                 {
+                     "path":  "CASA Material/CAAPs/CAAP_43-01_Annex_C_Supplementary_Part3.docx",
+                     "title":  "CAAP 43-01 Annex C Supplementary Part3",
+                     "group":  "casa-material-caaps",
+                     "ext":  "docx",
+                     "size":  275066,
+                     "sha256":  "27ae6d3bc69748692c436e66020ae856484f733f6b8acd344890cd66f1993b14",
+                     "modified":  "2026-11-14",
+                     "source":  "https://www.casa.gov.au/search-centre/civil-aviation-advisory-publications",
+                     "online":  {
+                                    "status":  "manual"
+                                }
+                 },
+                 {
+                     "path":  "CASA Material/CAAPs/CAAP_43-01_Maintenance_release.pdf",
+                     "title":  "CAAP 43-01 Maintenance release",
+                     "group":  "casa-material-caaps",
+                     "ext":  "pdf",
+                     "size":  749642,
+                     "sha256":  "2a1a6bf1257712f3d08e55571a90a5cf0e408d8861e406df60ad40611d8aa0ed",
+                     "modified":  "2026-11-14",
+                     "source":  "https://www.casa.gov.au/search-centre/civil-aviation-advisory-publications",
+                     "online":  {
+                                    "status":  "manual"
+                                }
+                 },
+                 {
+                     "path":  "CASA Material/CAAPs/CAAP_50A_B-1.pdf",
+                     "title":  "CAAP 50A B-1",
+                     "group":  "casa-material-caaps",
+                     "ext":  "pdf",
+                     "size":  382991,
+                     "sha256":  "aadcf391e78dfa16b593b0e3922eb469cbb2c536f4f8273cfaffc5c038621d89",
+                     "modified":  "2026-11-14",
+                     "source":  "https://www.casa.gov.au/search-centre/civil-aviation-advisory-publications",
+                     "online":  {
+                                    "status":  "manual"
+                                }
+                 },
+                 {
+                     "path":  "CASA Material/Legislation/CAOs/CAO_100.16_Distribution_rejection_of_components.pdf",
+                     "title":  "CAO 100.16 Distribution rejection of components",
+                     "group":  "casa-material-legislation-caos",
+                     "ext":  "pdf",
+                     "size":  752959,
+                     "sha256":  "e19762819b95b35d76d55e8114c833c44533a972fd81a165a705610f86450d8e",
+                     "modified":  "2026-11-14",
+                     "source":  "https://www.legislation.gov.au/F2015L01955/latest/downloads",
+                     "online":  {
+                                    "status":  "unchecked"
+                                }
+                 },
+                 {
+                     "path":  "CASA Material/Legislation/CAOs/CAO_100.23_Airworthiness_authorities_general.pdf",
+                     "title":  "CAO 100.23 Airworthiness authorities general",
+                     "group":  "casa-material-legislation-caos",
+                     "ext":  "pdf",
+                     "size":  298333,
+                     "sha256":  "e38eb0ceea633210213a06de488e4a75c48e1760eb58d95bb1488674f610b354",
+                     "modified":  "2026-11-14",
+                     "source":  "https://www.legislation.gov.au/F2007L04655/latest/downloads",
+                     "online":  {
+                                    "status":  "unchecked"
+                                }
+                 },
+                 {
+                     "path":  "CASA Material/Legislation/CAOs/CAO_100.24_Maintenance_authority.pdf",
+                     "title":  "CAO 100.24 Maintenance authority",
+                     "group":  "casa-material-legislation-caos",
+                     "ext":  "pdf",
+                     "size":  292019,
+                     "sha256":  "76070e7af2cf0594e4e208ec0919bfb0083fbcddc041ca6d19d5bb33f6200ecd",
+                     "modified":  "2026-11-14",
+                     "source":  "https://www.legislation.gov.au/F2007L04659/latest/downloads",
+                     "online":  {
+                                    "status":  "unchecked"
+                                }
+                 },
+                 {
+                     "path":  "CASA Material/Legislation/CAOs/CAO_100.27_NDT_authorities_Instrument_2015.pdf",
+                     "title":  "CAO 100.27 NDT authorities Instrument 2015",
+                     "group":  "casa-material-legislation-caos",
+                     "ext":  "pdf",
+                     "size":  592533,
+                     "sha256":  "e52e6a02a79961b72cbd90e56fd30d840cfba5707b31478ce1b9b8d18660d8bd",
+                     "modified":  "2026-11-14",
+                     "source":  "https://www.legislation.gov.au/F2015L00597/latest/downloads",
+                     "online":  {
+                                    "status":  "unchecked"
+                                }
+                 },
+                 {
+                     "path":  "CASA Material/Legislation/CAOs/CAO_100.28_Instrument_2007.pdf",
+                     "title":  "CAO 100.28 Instrument 2007",
+                     "group":  "casa-material-legislation-caos",
+                     "ext":  "pdf",
+                     "size":  467552,
+                     "sha256":  "3d52cd6675920809fd1fd139cadb7e35b0a97105b92d91a6fa87b92bc41ccc4a",
+                     "modified":  "2026-11-14",
+                     "source":  "https://www.legislation.gov.au/F2007L04661/latest/downloads",
+                     "online":  {
+                                    "status":  "unchecked"
+                                }
+                 },
+                 {
+                     "path":  "CASA Material/Legislation/CAOs/CAO_100.5_Maintenance_of_Australian_aircraft.pdf",
+                     "title":  "CAO 100.5 Maintenance of Australian aircraft",
+                     "group":  "casa-material-legislation-caos",
+                     "ext":  "pdf",
+                     "size":  2919525,
+                     "sha256":  "555c80ccb759c0d5b2a9f533cb0c3cddb3d76f257efbebb899bb34f59b552240",
+                     "modified":  "2026-11-14",
+                     "source":  "https://www.legislation.gov.au/F2005B00926/latest/downloads",
+                     "online":  {
+                                    "status":  "unchecked"
+                                }
+                 },
+                 {
+                     "path":  "CASA Material/Legislation/CAOs/CAO_100.7_Weight_control_Instrument_2015.pdf",
+                     "title":  "CAO 100.7 Weight control Instrument 2015",
+                     "group":  "casa-material-legislation-caos",
+                     "ext":  "pdf",
+                     "size":  987422,
+                     "sha256":  "eda6be7a30e6329adc144be97f8adcd5e42a84ab6b42174d7daa75e14cff91f6",
+                     "modified":  "2026-11-14",
+                     "source":  "https://www.legislation.gov.au/F2015L01127/latest/downloads",
+                     "online":  {
+                                    "status":  "unchecked"
+                                }
+                 },
+                 {
+                     "path":  "CASA Material/Legislation/CAOs/CAO_100.96_Instrument_2015.pdf",
+                     "title":  "CAO 100.96 Instrument 2015",
+                     "group":  "casa-material-legislation-caos",
+                     "ext":  "pdf",
+                     "size":  541038,
+                     "sha256":  "2ff2125cba8b8925272682f5ad59bc639bc1989fcc45d31b795a44a6751a85a7",
+                     "modified":  "2026-11-14",
+                     "source":  "https://www.legislation.gov.au/F2015L01128/latest/downloads",
+                     "online":  {
+                                    "status":  "unchecked"
+                                }
+                 },
+                 {
+                     "path":  "CASA Material/Legislation/CAOs/CAO_20.18_Aircraft_equipment_basic_operational_requirements_F2020C00611.pdf",
+                     "title":  "CAO 20.18 Aircraft equipment basic operational requirements F2020C00611",
+                     "group":  "casa-material-legislation-caos",
+                     "ext":  "pdf",
+                     "size":  1344178,
+                     "sha256":  "d120e38a6b94b9ae4e0cfbbd4b05f425f717909e1e9142da1bbc1b9570fed2c7",
+                     "modified":  "2026-11-14",
+                     "source":  "https://www.legislation.gov.au/F2014L01743/latest/downloads",
+                     "online":  {
+                                    "status":  "unchecked"
+                                }
+                 },
+                 {
+                     "path":  "CASA Material/Legislation/CAR_1988_Civil_Aviation_Regulations.pdf",
+                     "title":  "CAR 1988 Civil Aviation Regulations",
+                     "group":  "casa-material-legislation",
+                     "ext":  "pdf",
+                     "size":  1508772,
+                     "sha256":  "12fac16255fb88c95dabe71cc337e2f565ba8fbc1c4ea67adfe382b93a3431ed",
+                     "modified":  "2026-11-14",
+                     "source":  "https://www.legislation.gov.au/F1997B00935/latest/downloads",
+                     "online":  {
+                                    "status":  "unchecked"
+                                }
+                 },
+                 {
+                     "path":  "CASA Material/Legislation/CASR 1998/CASR_1998_Volume1.pdf",
+                     "title":  "CASR 1998 Volume1",
+                     "group":  "casa-material-legislation-casr-1998",
+                     "ext":  "pdf",
+                     "size":  1999254,
+                     "sha256":  "0b2ce61d0f75c04b933f53d358000ddc6955f695415d9d246f9bc4c8ce34fdbd",
+                     "modified":  "2026-11-14",
+                     "source":  "https://www.legislation.gov.au/F1998B00220/latest/downloads",
+                     "online":  {
+                                    "status":  "unchecked"
+                                }
+                 },
+                 {
+                     "path":  "CASA Material/Legislation/CASR 1998/CASR_1998_Volume2.pdf",
+                     "title":  "CASR 1998 Volume2",
+                     "group":  "casa-material-legislation-casr-1998",
+                     "ext":  "pdf",
+                     "size":  2863932,
+                     "sha256":  "9c8a3d5457c2cecac12fc3756ea8c0d53980357209a369bb4d1aa3e39bf55ba4",
+                     "modified":  "2026-11-14",
+                     "source":  "https://www.legislation.gov.au/F1998B00220/latest/downloads",
+                     "online":  {
+                                    "status":  "unchecked"
+                                }
+                 },
+                 {
+                     "path":  "CASA Material/Legislation/CASR 1998/CASR_1998_Volume3.pdf",
+                     "title":  "CASR 1998 Volume3",
+                     "group":  "casa-material-legislation-casr-1998",
+                     "ext":  "pdf",
+                     "size":  2583186,
+                     "sha256":  "a68332b84a40bcb87f7cbfd75bb6e2b1214f666a0f6080373af41fb3d8f47446",
+                     "modified":  "2026-11-14",
+                     "source":  "https://www.legislation.gov.au/F1998B00220/latest/downloads",
+                     "online":  {
+                                    "status":  "unchecked"
+                                }
+                 },
+                 {
+                     "path":  "CASA Material/Legislation/CASR 1998/CASR_1998_Volume4.pdf",
+                     "title":  "CASR 1998 Volume4",
+                     "group":  "casa-material-legislation-casr-1998",
+                     "ext":  "pdf",
+                     "size":  2154076,
+                     "sha256":  "6235c4ff5ebbe6233c920af678fb91ac6bafe1966afc674fbd4c777a8d7132ab",
+                     "modified":  "2026-11-14",
+                     "source":  "https://www.legislation.gov.au/F1998B00220/latest/downloads",
+                     "online":  {
+                                    "status":  "unchecked"
+                                }
+                 },
+                 {
+                     "path":  "CASA Material/Legislation/CASR 1998/CASR_1998_Volume5.pdf",
+                     "title":  "CASR 1998 Volume5",
+                     "group":  "casa-material-legislation-casr-1998",
+                     "ext":  "pdf",
+                     "size":  2280010,
+                     "sha256":  "392d7c9b5598415677d713ff6b2aa6f5cdba2b2f5c59ac92805cd79b248c17c9",
+                     "modified":  "2026-11-14",
+                     "source":  "https://www.legislation.gov.au/F1998B00220/latest/downloads",
+                     "online":  {
+                                    "status":  "unchecked"
+                                }
+                 }
+             ],
+    "changes":  [
+
+                ]
+}
