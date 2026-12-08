@@ -36,11 +36,14 @@ self.onmessage = async ev => {
     handle.flush(); handle.close(); handle = null;
     if (size != null && pos !== size) throw new Error(`size mismatch for ${path} (${pos} ≠ ${size})`);
     if (crc != null && ((c ^ 0xFFFFFFFF) >>> 0) !== (crc >>> 0)) throw new Error(`checksum mismatch for ${path} – the zip may be damaged`);
-    // Swap the verified copy into place.
+    // Swap the verified copy into place. Safari only accepts move(directory, name);
+    // if moving isn't possible at all, copy instead.
+    let moved = false;
     if (typeof fh.move === 'function') {
       try { await dir.removeEntry(name); } catch { }
-      await fh.move(name);
-    } else {
+      try { await fh.move(dir, name); moved = true; } catch { }
+    }
+    if (!moved) {
       const src = await fh.getFile();
       const dst = await (await dir.getFileHandle(name, { create: true })).createSyncAccessHandle();
       dst.truncate(0);

@@ -1,1 +1,1 @@
-window.MTC_VERSION = '2026.12.08-332dd24b';
+window.MTC_VERSION = '2026.12.08-2a79a29b';
